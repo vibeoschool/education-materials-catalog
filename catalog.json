@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T02:45:40.140Z",
+  "updatedAt": "2026-12-07T12:12:08.188Z",
   "materials": [
     {
       "id": "APP-1B63CC85520D",
@@ -15,7 +15,23 @@
       "url": "https://sky75-oss.github.io/-panflute-simulator/",
       "thumbnail": "https://raw.githubusercontent.com/vibeoschool/education-materials-catalog/main/thumbnails/APP-1B63CC85520D.png",
       "staffOnly": false,
-      "updatedAt": "2026-12-07T02:45:32.608Z",
+      "updatedAt": "2026-12-07T12:11:58.206Z",
+      "status": "운영 중"
+    },
+    {
+      "id": "APP-44A8F069EDF6",
+      "title": "즐거운 미술시간",
+      "description": "미술시간 이론 학습 후 실습 활용 사이트, 미술 진학 고등학교 및 대학교, 현재 미술시장 및 전시회 안내 등",
+      "type": "수업도구",
+      "tags": [],
+      "subjects": [
+        "미술"
+      ],
+      "author": "홍지연",
+      "url": "https://app-hongji33-artclass.vercel.app",
+      "thumbnail": "https://raw.githubusercontent.com/vibeoschool/education-materials-catalog/main/thumbnails/APP-44A8F069EDF6.png",
+      "staffOnly": false,
+      "updatedAt": "2026-12-07T12:11:58.199Z",
       "status": "운영 중"
     },
     {
@@ -35,22 +51,6 @@
       "status": "운영 중"
     },
     {
-      "id": "APP-44A8F069EDF6",
-      "title": "즐거운 미술시간",
-      "description": "미술시간 이론 학습 후 실습 활용 사이트, 미술 진학 고등학교 및 대학교, 현재 미술시장 및 전시회 안내 등",
-      "type": "수업도구",
-      "tags": [],
-      "subjects": [
-        "미술"
-      ],
-      "author": "홍지연",
-      "url": "https://app-hongji33-artclass.vercel.app",
-      "thumbnail": "https://raw.githubusercontent.com/vibeoschool/education-materials-catalog/main/thumbnails/APP-44A8F069EDF6.png",
-      "staffOnly": false,
-      "updatedAt": "2026-11-30T13:24:41.868Z",
-      "status": "운영 중"
-    },
-    {
       "id": "APP-5ED6FA11967C",
       "title": "미니앱 5종(타이머, 만화경, 순발력게임, 주사위 굴리기, 교실 자리배치)",
       "description": "수업시간에 간단하게 쓰기 좋은 다양한 앱 모음",
@@ -64,25 +64,6 @@
       "thumbnail": "https://raw.githubusercontent.com/vibeoschool/education-materials-catalog/main/thumbnails/APP-5ED6FA11967C.png",
       "staffOnly": false,
       "updatedAt": "2026-11-25T10:26:12.071Z",
-      "status": "운영 중"
-    },
-    {
-      "id": "APP-089F1B7401C8",
-      "title": "Book Universe",
-      "description": "영어 교과, 독서 동아리, 독서 에세이 수업 등 다양한 독서 활동에서 독서 후 감상평을 기록할 수 있는 앱입니다.",
-      "type": "수업도구",
-      "tags": [
-        "기타"
-      ],
-      "subjects": [
-        "창의적 체험활동",
-        "기타"
-      ],
-      "author": "김수경",
-      "url": "https://app-skkim7007-bookuniverse.vercel.app",
-      "thumbnail": "https://raw.githubusercontent.com/vibeoschool/education-materials-catalog/main/thumbnails/APP-089F1B7401C8.png",
-      "staffOnly": false,
-      "updatedAt": "2026-11-16T10:12:25.913Z",
       "status": "운영 중"
     },
     {
