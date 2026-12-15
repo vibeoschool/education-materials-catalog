@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T06:44:21.874Z",
+  "updatedAt": "2026-12-15T02:52:16.647Z",
   "materials": [
     {
       "id": "APP-1B63CC85520D",
@@ -15,26 +15,7 @@
       "url": "https://sky75-oss.github.io/-panflute-simulator/",
       "thumbnail": "https://raw.githubusercontent.com/vibeoschool/education-materials-catalog/main/thumbnails/APP-1B63CC85520D.png",
       "staffOnly": false,
-      "updatedAt": "2026-12-14T06:44:05.234Z",
-      "status": "운영 중"
-    },
-    {
-      "id": "APP-089F1B7401C8",
-      "title": "Book Universe",
-      "description": "영어 교과, 독서 동아리, 독서 에세이 수업 등 다양한 독서 활동에서 독서 후 감상평을 기록할 수 있는 앱입니다.",
-      "type": "수업도구",
-      "tags": [
-        "기타"
-      ],
-      "subjects": [
-        "창의적 체험활동",
-        "기타"
-      ],
-      "author": "김수경",
-      "url": "https://app-skkim7007-bookuniverse.vercel.app",
-      "thumbnail": "https://raw.githubusercontent.com/vibeoschool/education-materials-catalog/main/thumbnails/APP-089F1B7401C8.png",
-      "staffOnly": false,
-      "updatedAt": "2026-12-08T01:54:58.061Z",
+      "updatedAt": "2026-12-15T02:52:00.091Z",
       "status": "운영 중"
     },
     {
@@ -50,7 +31,7 @@
       "url": "https://app-hongji33-artclass.vercel.app",
       "thumbnail": "https://raw.githubusercontent.com/vibeoschool/education-materials-catalog/main/thumbnails/APP-44A8F069EDF6.png",
       "staffOnly": false,
-      "updatedAt": "2026-12-07T12:11:58.199Z",
+      "updatedAt": "2026-12-15T02:52:00.082Z",
       "status": "운영 중"
     },
     {
