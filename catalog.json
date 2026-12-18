@@ -1,7 +1,25 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T05:26:20.939Z",
+  "updatedAt": "2026-12-18T05:31:44.884Z",
   "materials": [
+    {
+      "id": "APP-16A945D9F5DE",
+      "title": "Busan Pick",
+      "description": "2학년 영어 8단원 Clever Spending 복습",
+      "type": "수업도구",
+      "tags": [
+        "생활지도"
+      ],
+      "subjects": [
+        "영어"
+      ],
+      "author": "김수경",
+      "url": "https://skkim7007.github.io/busan-pick/",
+      "thumbnail": "https://raw.githubusercontent.com/vibeoschool/education-materials-catalog/main/thumbnails/APP-16A945D9F5DE.png",
+      "staffOnly": false,
+      "updatedAt": "2026-12-18T05:31:26.506Z",
+      "status": "운영 중"
+    },
     {
       "id": "APP-BC4153950126",
       "title": "데일리 스쿱(매일 읽는 영자신문)",
