@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T05:22:52.598Z",
+  "updatedAt": "2026-12-18T05:26:20.939Z",
   "materials": [
     {
       "id": "APP-BC4153950126",
@@ -12,10 +12,10 @@
         "영어"
       ],
       "author": "최은지",
-      "url": "https://app-chloechoiej-commits-daily-scoop-english-news.vercel.app",
+      "url": "https://app-chloechoiej-commits-daily-scoop.vercel.app",
       "thumbnail": "https://raw.githubusercontent.com/vibeoschool/education-materials-catalog/main/thumbnails/APP-BC4153950126.png",
       "staffOnly": false,
-      "updatedAt": "2026-12-18T05:22:22.959Z",
+      "updatedAt": "2026-12-18T05:26:02.159Z",
       "status": "운영 중"
     },
     {
