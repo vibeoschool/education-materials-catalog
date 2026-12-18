@@ -1,7 +1,24 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T05:57:04.743Z",
+  "updatedAt": "2026-12-18T06:17:48.270Z",
   "materials": [
+    {
+      "id": "APP-D6F80F8AB5BD",
+      "title": "부산 학생맞춤통합지원 지역자원 지도",
+      "description": "부산 5개 권역의 학생 지원 기관 336곳을 분야와 구·군별로 찾고 학교에서 가까운 순으로 살펴볼 수 있는 비공식 지도입니다.",
+      "type": "업무간소화",
+      "tags": [
+        "상담",
+        "생활지도"
+      ],
+      "subjects": [],
+      "author": "오션중학교 오정훈 교감",
+      "url": "https://totoromaum.github.io/busan-resource-map/",
+      "thumbnail": "https://raw.githubusercontent.com/vibeoschool/education-materials-catalog/main/thumbnails/APP-D6F80F8AB5BD.png",
+      "staffOnly": false,
+      "updatedAt": "2026-12-18T06:17:39.211Z",
+      "status": "운영 중"
+    },
     {
       "id": "APP-16A945D9F5DE",
       "title": "Busan Pick",
