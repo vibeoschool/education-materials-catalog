@@ -1,7 +1,23 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T01:43:55.176Z",
+  "updatedAt": "2026-12-18T05:21:11.086Z",
   "materials": [
+    {
+      "id": "APP-F8471A32493B",
+      "title": "원근법 스케치 교실",
+      "description": "중학교 미술 시간에 원근법으로 그림을 그리기 위해 소실점, 눈높이, 1점 투시, 2점 투시를 이해하고 학습하는 앱",
+      "type": "교수학습자료",
+      "tags": [],
+      "subjects": [
+        "미술"
+      ],
+      "author": "홍지연",
+      "url": "https://app-hongji33-art-vp.vercel.app",
+      "thumbnail": "https://raw.githubusercontent.com/vibeoschool/education-materials-catalog/main/thumbnails/APP-F8471A32493B.png",
+      "staffOnly": false,
+      "updatedAt": "2026-12-18T05:21:02.817Z",
+      "status": "운영 중"
+    },
     {
       "id": "APP-1B63CC85520D",
       "title": "팬플루트 음파 시각화 시뮬레이터",
