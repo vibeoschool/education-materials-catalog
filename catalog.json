@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T05:31:44.884Z",
+  "updatedAt": "2026-12-18T05:57:04.743Z",
   "materials": [
     {
       "id": "APP-16A945D9F5DE",
@@ -18,22 +18,6 @@
       "thumbnail": "https://raw.githubusercontent.com/vibeoschool/education-materials-catalog/main/thumbnails/APP-16A945D9F5DE.png",
       "staffOnly": false,
       "updatedAt": "2026-12-18T05:31:26.506Z",
-      "status": "운영 중"
-    },
-    {
-      "id": "APP-BC4153950126",
-      "title": "데일리 스쿱(매일 읽는 영자신문)",
-      "description": "환경, 과학, 문화 등 분야별 영자신문기사가 중학생 수준에 맞추어 매일 5편씩 업로드되어 기사를 읽고, 단어 및 문법을 학습하며 배경지식을 확장시키고 및 영어 읽기 활동을 꾸준히 할 수 있도록 도움을 주는 앱",
-      "type": "교수학습자료",
-      "tags": [],
-      "subjects": [
-        "영어"
-      ],
-      "author": "최은지",
-      "url": "https://app-chloechoiej-commits-daily-scoop.vercel.app",
-      "thumbnail": "https://raw.githubusercontent.com/vibeoschool/education-materials-catalog/main/thumbnails/APP-BC4153950126.png",
-      "staffOnly": false,
-      "updatedAt": "2026-12-18T05:26:02.159Z",
       "status": "운영 중"
     },
     {
