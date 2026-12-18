@@ -1,24 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T06:17:48.270Z",
+  "updatedAt": "2026-12-18T07:18:05.531Z",
   "materials": [
-    {
-      "id": "APP-D6F80F8AB5BD",
-      "title": "부산 학생맞춤통합지원 지역자원 지도",
-      "description": "부산 5개 권역의 학생 지원 기관 336곳을 분야와 구·군별로 찾고 학교에서 가까운 순으로 살펴볼 수 있는 비공식 지도입니다.",
-      "type": "업무간소화",
-      "tags": [
-        "상담",
-        "생활지도"
-      ],
-      "subjects": [],
-      "author": "오션중학교 오정훈 교감",
-      "url": "https://totoromaum.github.io/busan-resource-map/",
-      "thumbnail": "https://raw.githubusercontent.com/vibeoschool/education-materials-catalog/main/thumbnails/APP-D6F80F8AB5BD.png",
-      "staffOnly": false,
-      "updatedAt": "2026-12-18T06:17:39.211Z",
-      "status": "운영 중"
-    },
     {
       "id": "APP-16A945D9F5DE",
       "title": "Busan Pick",
@@ -34,7 +17,40 @@
       "url": "https://skkim7007.github.io/busan-pick/",
       "thumbnail": "https://raw.githubusercontent.com/vibeoschool/education-materials-catalog/main/thumbnails/APP-16A945D9F5DE.png",
       "staffOnly": false,
-      "updatedAt": "2026-12-18T05:31:26.506Z",
+      "updatedAt": "2026-12-18T07:17:38.819Z",
+      "status": "운영 중"
+    },
+    {
+      "id": "APP-1B63CC85520D",
+      "title": "팬플루트 음파 시각화 시뮬레이터",
+      "description": "팬플루트를 만들며 관 길이·진동수·파형의 관계를 탐구하는 중학교 음악 STEAM 시뮬레이터",
+      "type": "교수학습자료",
+      "tags": [],
+      "subjects": [
+        "음악"
+      ],
+      "author": "박혜란",
+      "url": "https://sky75-oss.github.io/-panflute-simulator/",
+      "thumbnail": "https://raw.githubusercontent.com/vibeoschool/education-materials-catalog/main/thumbnails/APP-1B63CC85520D.png",
+      "staffOnly": false,
+      "updatedAt": "2026-12-18T07:17:38.209Z",
+      "status": "운영 중"
+    },
+    {
+      "id": "APP-D6F80F8AB5BD",
+      "title": "부산 학생맞춤통합지원 지역자원 지도",
+      "description": "부산 5개 권역의 학생 지원 기관 336곳을 분야와 구·군별로 찾고 학교에서 가까운 순으로 살펴볼 수 있는 비공식 지도입니다.",
+      "type": "업무간소화",
+      "tags": [
+        "상담",
+        "생활지도"
+      ],
+      "subjects": [],
+      "author": "오션중학교 오정훈 교감",
+      "url": "https://totoromaum.github.io/busan-resource-map/",
+      "thumbnail": "https://raw.githubusercontent.com/vibeoschool/education-materials-catalog/main/thumbnails/APP-D6F80F8AB5BD.png",
+      "staffOnly": false,
+      "updatedAt": "2026-12-18T07:17:35.146Z",
       "status": "운영 중"
     },
     {
@@ -51,22 +67,6 @@
       "thumbnail": "https://raw.githubusercontent.com/vibeoschool/education-materials-catalog/main/thumbnails/APP-F8471A32493B.png",
       "staffOnly": false,
       "updatedAt": "2026-12-18T05:21:02.817Z",
-      "status": "운영 중"
-    },
-    {
-      "id": "APP-1B63CC85520D",
-      "title": "팬플루트 음파 시각화 시뮬레이터",
-      "description": "팬플루트를 만들며 관 길이·진동수·파형의 관계를 탐구하는 중학교 음악 STEAM 시뮬레이터",
-      "type": "교수학습자료",
-      "tags": [],
-      "subjects": [
-        "음악"
-      ],
-      "author": "박혜란",
-      "url": "https://sky75-oss.github.io/-panflute-simulator/",
-      "thumbnail": "https://raw.githubusercontent.com/vibeoschool/education-materials-catalog/main/thumbnails/APP-1B63CC85520D.png",
-      "staffOnly": false,
-      "updatedAt": "2026-12-18T01:43:47.182Z",
       "status": "운영 중"
     },
     {
