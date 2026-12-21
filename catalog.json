@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T03:52:41.294Z",
+  "updatedAt": "2026-12-21T11:16:17.533Z",
   "materials": [
     {
       "id": "APP-16A945D9F5DE",
@@ -17,7 +17,7 @@
       "url": "https://skkim7007.github.io/busan-pick/",
       "thumbnail": "https://raw.githubusercontent.com/vibeoschool/education-materials-catalog/main/thumbnails/APP-16A945D9F5DE.png",
       "staffOnly": false,
-      "updatedAt": "2026-12-21T03:52:27.253Z",
+      "updatedAt": "2026-12-21T11:15:55.815Z",
       "status": "운영 중"
     },
     {
@@ -33,23 +33,7 @@
       "url": "https://sky75-oss.github.io/-panflute-simulator/",
       "thumbnail": "https://raw.githubusercontent.com/vibeoschool/education-materials-catalog/main/thumbnails/APP-1B63CC85520D.png",
       "staffOnly": false,
-      "updatedAt": "2026-12-21T03:52:26.549Z",
-      "status": "운영 중"
-    },
-    {
-      "id": "APP-44A8F069EDF6",
-      "title": "즐거운 미술시간",
-      "description": "미술시간 이론 학습 후 실습 활용 사이트, 미술 진학 고등학교 및 대학교, 현재 미술시장 및 전시회 안내 등",
-      "type": "수업도구",
-      "tags": [],
-      "subjects": [
-        "미술"
-      ],
-      "author": "홍지연",
-      "url": "https://app-hongji33-artclass.vercel.app",
-      "thumbnail": "https://raw.githubusercontent.com/vibeoschool/education-materials-catalog/main/thumbnails/APP-44A8F069EDF6.png",
-      "staffOnly": false,
-      "updatedAt": "2026-12-21T03:52:26.544Z",
+      "updatedAt": "2026-12-21T11:15:55.150Z",
       "status": "운영 중"
     },
     {
@@ -66,7 +50,23 @@
       "url": "https://totoromaum.github.io/busan-resource-map/",
       "thumbnail": "https://raw.githubusercontent.com/vibeoschool/education-materials-catalog/main/thumbnails/APP-D6F80F8AB5BD.png",
       "staffOnly": false,
-      "updatedAt": "2026-12-21T03:51:52.479Z",
+      "updatedAt": "2026-12-21T11:15:51.509Z",
+      "status": "운영 중"
+    },
+    {
+      "id": "APP-44A8F069EDF6",
+      "title": "즐거운 미술시간",
+      "description": "미술시간 이론 학습 후 실습 활용 사이트, 미술 진학 고등학교 및 대학교, 현재 미술시장 및 전시회 안내 등",
+      "type": "수업도구",
+      "tags": [],
+      "subjects": [
+        "미술"
+      ],
+      "author": "홍지연",
+      "url": "https://app-hongji33-artclass.vercel.app",
+      "thumbnail": "https://raw.githubusercontent.com/vibeoschool/education-materials-catalog/main/thumbnails/APP-44A8F069EDF6.png",
+      "staffOnly": false,
+      "updatedAt": "2026-12-21T03:52:26.544Z",
       "status": "운영 중"
     },
     {
