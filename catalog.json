@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T08:49:38.412Z",
+  "updatedAt": "2026-12-22T16:14:36.190Z",
   "materials": [
     {
       "id": "APP-16A945D9F5DE",
@@ -17,7 +17,7 @@
       "url": "https://skkim7007.github.io/busan-pick/",
       "thumbnail": "https://raw.githubusercontent.com/vibeoschool/education-materials-catalog/main/thumbnails/APP-16A945D9F5DE.png",
       "staffOnly": false,
-      "updatedAt": "2026-12-22T08:49:12.262Z",
+      "updatedAt": "2026-12-22T16:14:21.429Z",
       "status": "운영 중"
     },
     {
@@ -33,23 +33,7 @@
       "url": "https://sky75-oss.github.io/-panflute-simulator/",
       "thumbnail": "https://raw.githubusercontent.com/vibeoschool/education-materials-catalog/main/thumbnails/APP-1B63CC85520D.png",
       "staffOnly": false,
-      "updatedAt": "2026-12-22T08:49:11.562Z",
-      "status": "운영 중"
-    },
-    {
-      "id": "APP-12CD47C57BCA",
-      "title": "중학교 과학 수업용 인터랙티브 시뮬레이션 모음",
-      "description": "과학수업시간에 실험이 어려운 경우 시뮬레이션 할 수 있는 앱 모음",
-      "type": "교수학습자료",
-      "tags": [],
-      "subjects": [
-        "과학"
-      ],
-      "author": "손영국",
-      "url": "https://app-sonyoungguk-sciencelab.vercel.app",
-      "thumbnail": "https://raw.githubusercontent.com/vibeoschool/education-materials-catalog/main/thumbnails/APP-12CD47C57BCA.png",
-      "staffOnly": false,
-      "updatedAt": "2026-12-22T08:49:09.834Z",
+      "updatedAt": "2026-12-22T16:14:20.855Z",
       "status": "운영 중"
     },
     {
@@ -66,7 +50,23 @@
       "url": "https://totoromaum.github.io/busan-resource-map/",
       "thumbnail": "https://raw.githubusercontent.com/vibeoschool/education-materials-catalog/main/thumbnails/APP-D6F80F8AB5BD.png",
       "staffOnly": false,
-      "updatedAt": "2026-12-22T08:48:43.054Z",
+      "updatedAt": "2026-12-22T16:14:17.623Z",
+      "status": "운영 중"
+    },
+    {
+      "id": "APP-12CD47C57BCA",
+      "title": "중학교 과학 수업용 인터랙티브 시뮬레이션 모음",
+      "description": "과학수업시간에 실험이 어려운 경우 시뮬레이션 할 수 있는 앱 모음",
+      "type": "교수학습자료",
+      "tags": [],
+      "subjects": [
+        "과학"
+      ],
+      "author": "손영국",
+      "url": "https://app-sonyoungguk-sciencelab.vercel.app",
+      "thumbnail": "https://raw.githubusercontent.com/vibeoschool/education-materials-catalog/main/thumbnails/APP-12CD47C57BCA.png",
+      "staffOnly": false,
+      "updatedAt": "2026-12-22T08:49:09.834Z",
       "status": "운영 중"
     },
     {
